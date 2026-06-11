@@ -1,3 +1,7 @@
 float32 distance  # How far is the dishwasher
 ---
+geometry_msgs/Pose pose
+bool success
 float32 percentage 
+string message
+
